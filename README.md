@@ -37,7 +37,7 @@ Total: **3,641** lines of code across **30** files in the top 5 languages.
 
 ## Popularity
 
-- **Stars**: 3,086 · **Forks**: 87 · **Open issues**: 88 · **Contributors**: 28
+- **Stars**: 3,087 · **Forks**: 87 · **Open issues**: 88 · **Contributors**: 28
 
 ## Totals (cumulative)
 
@@ -47,12 +47,12 @@ Total: **3,641** lines of code across **30** files in the top 5 languages.
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-10-31 | 1 | 1 | 0 | 2 | 0 | 3 |
-| last60d | 2026-10-01 | 2 | 3 | 0 | 3 | 2 | 8 |
-| 90d | 2026-09-01 | 2 | 3 | 0 | 4 | 2 | 8 |
-| last180d | 2026-06-03 | 2 | 5 | 0 | 9 | 3 | 12 |
-| 360d | 2025-12-05 | 3 | 14 | 0 | 25 | 8 | 56 |
-| last720d | 2024-12-10 | 8 | 41 | 0 | 55 | 10 | 107 |
+| 30d | 2026-11-01 | 1 | 1 | 0 | 2 | 0 | 3 |
+| last60d | 2026-10-02 | 2 | 3 | 0 | 3 | 2 | 8 |
+| 90d | 2026-09-02 | 2 | 3 | 0 | 4 | 2 | 8 |
+| last180d | 2026-06-04 | 2 | 5 | 0 | 9 | 3 | 12 |
+| 360d | 2025-12-06 | 3 | 14 | 0 | 25 | 8 | 56 |
+| last720d | 2024-12-11 | 8 | 41 | 0 | 55 | 10 | 107 |
 
 ## Release assets
 
@@ -60,18 +60,6 @@ Total: **3,641** lines of code across **30** files in the top 5 languages.
 |-------|-----:|--------|
 | [bluetui-aarch64-linux-musl](https://github.com/pythops/bluetui/releases/download/v0.8.3/bluetui-aarch64-linux-musl) | 2.9 MiB | `native/linux/arm64/musl` |
 | [bluetui-x86_64-linux-musl](https://github.com/pythops/bluetui/releases/download/v0.8.3/bluetui-x86_64-linux-musl) | 3.3 MiB | `native/linux/x64/musl` |
-
-## Distribution status
-
-Reported by **29** distros on [repology.org](https://repology.org/project/bluetui). **6** are ✅ on the latest upstream release, **17** are ⚠️ on an older version.
-
-| Distro | Version | Status |
-|--------|---------|--------|
-| Arch | `0.8.3` | ✅ latest |
-| Nix unstable | `0.8.3` | ✅ latest |
-| Void | `0.8.1` | ⚠️ outdated |
-| Alpine edge | `0.8.1` | ⚠️ outdated |
-| openSUSE Tumbleweed | `0.8.2` | ⚠️ outdated |
 
 ## Improve this data
 
@@ -82,4 +70,4 @@ Install metadata for bluetui lives in the [x-cmd/install](https://github.com/x-c
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261130.yml` · 2026-11-30T09:49:13Z._
+_Snapshot: `data/card/261201.yml` · 2026-12-01T17:04:27Z._
