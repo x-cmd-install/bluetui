@@ -103,7 +103,7 @@
       "state": "uploaded",
       "size": 3437856,
       "digest": "sha256:45df073c86b6e09fe5cb605532aa05e05632ff820ab48489001c5e758ec021a4",
-      "download_count": 194,
+      "download_count": 211,
       "created_at": "2026-11-22T18:44:01Z",
       "updated_at": "2026-11-22T18:44:01Z",
       "browser_download_url": "https://github.com/pythops/bluetui/releases/download/v0.8.3/bluetui-x86_64-linux-musl"
