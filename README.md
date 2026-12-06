@@ -47,12 +47,12 @@ Total: **3,641** lines of code across **30** files in the top 5 languages.
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-05 | 1 | 1 | 0 | 2 | 0 | 3 |
-| last60d | 2026-10-06 | 2 | 3 | 0 | 3 | 2 | 8 |
-| 90d | 2026-09-06 | 2 | 3 | 0 | 3 | 2 | 8 |
-| last180d | 2026-06-08 | 2 | 5 | 0 | 8 | 3 | 12 |
-| 360d | 2025-12-10 | 3 | 13 | 0 | 25 | 8 | 56 |
-| last720d | 2024-12-15 | 8 | 40 | 0 | 55 | 10 | 107 |
+| 30d | 2026-11-06 | 1 | 1 | 0 | 2 | 0 | 0 |
+| last60d | 2026-10-07 | 2 | 2 | 0 | 3 | 2 | 0 |
+| 90d | 2026-09-07 | 2 | 3 | 0 | 3 | 2 | 0 |
+| last180d | 2026-06-09 | 2 | 5 | 0 | 8 | 3 | 0 |
+| 360d | 2025-12-11 | 3 | 13 | 0 | 25 | 8 | 0 |
+| last720d | 2024-12-16 | 8 | 40 | 0 | 54 | 10 | 107 |
 
 ## Release assets
 
@@ -60,6 +60,18 @@ Total: **3,641** lines of code across **30** files in the top 5 languages.
 |-------|-----:|--------|
 | [bluetui-aarch64-linux-musl](https://github.com/pythops/bluetui/releases/download/v0.8.3/bluetui-aarch64-linux-musl) | 2.9 MiB | `native/linux/arm64/musl` |
 | [bluetui-x86_64-linux-musl](https://github.com/pythops/bluetui/releases/download/v0.8.3/bluetui-x86_64-linux-musl) | 3.3 MiB | `native/linux/x64/musl` |
+
+## Distribution status
+
+Reported by **29** distros on [repology.org](https://repology.org/project/bluetui). **9** are ✅ on the latest upstream release, **14** are ⚠️ on an older version.
+
+| Distro | Version | Status |
+|--------|---------|--------|
+| Arch | `0.8.3` | ✅ latest |
+| Nix unstable | `0.8.3` | ✅ latest |
+| Void | `0.8.1` | ⚠️ outdated |
+| Alpine edge | `0.8.1` | ⚠️ outdated |
+| openSUSE Tumbleweed | `0.8.3` | ✅ latest |
 
 ## Improve this data
 
@@ -70,4 +82,4 @@ Install metadata for bluetui lives in the [x-cmd/install](https://github.com/x-c
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261205.yml` · 2026-12-05T09:19:44Z._
+_Snapshot: `data/card/261206.yml` · 2026-12-06T08:57:05Z._
