@@ -37,7 +37,7 @@ x install bluetui
 
 ## 流行度
 
-- **Star**: 3,091 · **Fork**: 87 · **开放 issue**: 88 · **贡献者**: 28
+- **Star**: 3,093 · **Fork**: 87 · **开放 issue**: 88 · **贡献者**: 28
 
 ## 累计统计
 
@@ -47,12 +47,12 @@ x install bluetui
 
 | 时间窗口 | 起始 | 发布 | 已合并 PR | 开放 PR | 已关闭 issue | 开放 issue | 提交 |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-11 | 1 | 1 | 0 | 2 | 0 | 3 |
-| last60d | 2026-10-12 | 1 | 2 | 0 | 3 | 2 | 4 |
-| 90d | 2026-09-12 | 2 | 3 | 0 | 3 | 2 | 8 |
-| last180d | 2026-06-14 | 2 | 5 | 0 | 7 | 3 | 12 |
-| 360d | 2025-12-16 | 3 | 13 | 0 | 23 | 8 | 56 |
-| last720d | 2024-12-21 | 8 | 38 | 0 | 53 | 10 | 105 |
+| 30d | 2026-11-12 | 1 | 1 | 0 | 2 | 0 | 3 |
+| last60d | 2026-10-13 | 1 | 2 | 0 | 3 | 2 | 4 |
+| 90d | 2026-09-13 | 2 | 3 | 0 | 3 | 2 | 8 |
+| last180d | 2026-06-15 | 2 | 4 | 0 | 7 | 3 | 12 |
+| 360d | 2025-12-17 | 3 | 13 | 0 | 23 | 8 | 56 |
+| last720d | 2024-12-22 | 7 | 37 | 0 | 52 | 10 | 104 |
 
 ## Release 资产
 
@@ -60,6 +60,18 @@ x install bluetui
 |------|-----:|----------|
 | [bluetui-aarch64-linux-musl](https://github.com/pythops/bluetui/releases/download/v0.8.3/bluetui-aarch64-linux-musl) | 2.9 MiB | `native/linux/arm64/musl` |
 | [bluetui-x86_64-linux-musl](https://github.com/pythops/bluetui/releases/download/v0.8.3/bluetui-x86_64-linux-musl) | 3.3 MiB | `native/linux/x64/musl` |
+
+## 发行版状态
+
+在 [repology.org](https://repology.org/project/bluetui) 上共有 **29** 个发行版报告此项目。**9** 个 ✅ 已是最新上游版本，**14** 个 ⚠️ 使用旧版本。
+
+| 发行版 | 版本 | 状态 |
+|--------|------|------|
+| Arch | `0.8.3` | ✅ latest |
+| Nix unstable | `0.8.3` | ✅ latest |
+| Void | `0.8.1` | ⚠️ outdated |
+| Alpine edge | `0.8.1` | ⚠️ outdated |
+| openSUSE Tumbleweed | `0.8.3` | ✅ latest |
 
 ## 改进这些数据
 
@@ -70,4 +82,4 @@ bluetui 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/install) 
 
 本页面的数据（card / loc / scorecard / release）由 [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) 自动采集，每日重新生成。**安装行为**（版本选择、平台差异、依赖处理）的改进应提交到上游索引。
 
-_数据快照: `data/card/261211.yml` · 2026-12-11T16:38:25Z._
+_数据快照: `data/card/261212.yml` · 2026-12-12T15:32:40Z._
