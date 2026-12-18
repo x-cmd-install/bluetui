@@ -47,12 +47,12 @@ Total: **3,641** lines of code across **30** files in the top 5 languages.
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-16 | 1 | 1 | 0 | 2 | 0 | 3 |
-| last60d | 2026-10-17 | 1 | 2 | 0 | 3 | 2 | 4 |
-| 90d | 2026-09-17 | 2 | 3 | 0 | 3 | 2 | 8 |
-| last180d | 2026-06-19 | 2 | 4 | 0 | 7 | 3 | 12 |
-| 360d | 2025-12-21 | 3 | 13 | 0 | 21 | 8 | 56 |
-| last720d | 2024-12-26 | 7 | 37 | 0 | 51 | 10 | 103 |
+| 30d | 2026-11-18 | 1 | 1 | 0 | 2 | 0 | 3 |
+| last60d | 2026-10-19 | 1 | 2 | 0 | 3 | 2 | 4 |
+| 90d | 2026-09-19 | 2 | 3 | 0 | 3 | 2 | 8 |
+| last180d | 2026-06-21 | 2 | 4 | 0 | 7 | 3 | 12 |
+| 360d | 2025-12-23 | 3 | 13 | 0 | 20 | 8 | 56 |
+| last720d | 2024-12-28 | 7 | 37 | 0 | 51 | 10 | 103 |
 
 ## Release assets
 
@@ -70,4 +70,4 @@ Install metadata for bluetui lives in the [x-cmd/install](https://github.com/x-c
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261216.yml` · 2026-12-16T15:25:34Z._
+_Snapshot: `data/card/261218.yml` · 2026-12-18T06:17:14Z._
