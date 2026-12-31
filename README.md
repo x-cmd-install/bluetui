@@ -37,22 +37,22 @@ Total: **3,641** lines of code across **30** files in the top 5 languages.
 
 ## Popularity
 
-- **Stars**: 3,104 · **Forks**: 88 · **Open issues**: 90 · **Contributors**: 28
+- **Stars**: 3,105 · **Forks**: 89 · **Open issues**: 90 · **Contributors**: 28
 
 ## Totals (cumulative)
 
-- **Releases**: 14 · **Merged PRs**: 49 · **Open PRs**: 0 · **Closed issues**: 77 · **Open issues**: 13 · **Commits**: 171
+- **Releases**: 14 · **Merged PRs**: 49 · **Open PRs**: 1 · **Closed issues**: 77 · **Open issues**: 13 · **Commits**: 171
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-30 | 0 | 0 | 0 | 0 | 2 | 0 |
-| last60d | 2026-10-31 | 1 | 1 | 0 | 2 | 2 | 3 |
-| 90d | 2026-10-01 | 2 | 3 | 0 | 3 | 4 | 8 |
-| last180d | 2026-07-03 | 2 | 4 | 0 | 7 | 5 | 11 |
-| 360d | 2026-01-04 | 3 | 12 | 0 | 19 | 10 | 55 |
-| last720d | 2025-01-09 | 7 | 37 | 0 | 51 | 12 | 103 |
+| 30d | 2026-12-01 | 0 | 0 | 1 | 0 | 2 | 0 |
+| last60d | 2026-11-01 | 1 | 1 | 1 | 2 | 2 | 3 |
+| 90d | 2026-10-02 | 2 | 3 | 1 | 3 | 4 | 8 |
+| last180d | 2026-07-04 | 2 | 4 | 1 | 7 | 5 | 11 |
+| 360d | 2026-01-05 | 3 | 12 | 1 | 19 | 10 | 55 |
+| last720d | 2025-01-10 | 7 | 37 | 1 | 50 | 12 | 103 |
 
 ## Release assets
 
@@ -70,4 +70,4 @@ Install metadata for bluetui lives in the [x-cmd/install](https://github.com/x-c
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261230.yml` · 2026-12-30T07:21:31Z._
+_Snapshot: `data/card/261231.yml` · 2026-12-31T07:22:35Z._
